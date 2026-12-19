@@ -1,0 +1,7 @@
+Linear regression predicts continuous numerical values using relationships between input features and outcomes. A coefficient represents how the predicted target changes when a feature increases by one unit. The intercept is the predicted outcome when all features are zero.
+
+Mean squared error measures average squared prediction error. Gradient descent updates model parameters to minimize the loss. The learning rate controls the size of parameter updates.
+
+A separate test dataset estimates generalization to unseen examples. Cross-validation evaluates a model across multiple train and validation splits. Comparing model metrics helps avoid relying on a single score.
+
+Overfitting occurs when a model learns noise instead of useful patterns. Underfitting occurs when a model cannot capture important relationships. A final model should be evaluated using data not used to tune its parameters.
