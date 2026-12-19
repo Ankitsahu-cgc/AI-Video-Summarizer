@@ -1,7 +1,2 @@
-gradio
-yt-dlp
-faster-whisper
-transformers
-torch
-reportlab
-ffmpeg-python
+# Local web app + optional CPU-based transcription.
+-e .[media,youtube]

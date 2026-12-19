@@ -1,0 +1,13 @@
+.git
+.venv
+__pycache__
+**/__pycache__
+*.egg-info
+*.ipynb
+tests
+temp
+outputs
+*.wav
+*.mp3
+*.mp4
+.env*
